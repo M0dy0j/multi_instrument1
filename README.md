@@ -1,16 +1,27 @@
-# multi_instrument1
+# Multi Instrument
 
-A new Flutter project.
+A Flutter app with a playable piano, guitar and flute, plus quick contact buttons.
 
-## Getting Started
+## Features
 
-This project is a starting point for a Flutter application.
+- Playable piano keyboard using MIDI sounds
+- Guitar and flute screens
+- Call, email and website buttons
 
-A few resources to get you started if this is your first Flutter project:
+## Built with
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
+Flutter, piano, flutter_midi, url_launcher
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Run it
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Status
+
+Updated in December 2026 to Dart 3 and Flutter 3.50 (packages upgraded, analyzer errors fixed).
+
+---
+Made by [Mohammed Abu Joma](https://github.com/M0dy0j)

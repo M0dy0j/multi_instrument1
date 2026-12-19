@@ -1,6 +1,6 @@
 import 'dart:typed_data';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_midi/flutter_midi.dart';
 import 'package:geolocator/geolocator.dart';
@@ -49,8 +49,8 @@ class _MyHomePageState extends State<MyHomePage> {
 
   void load(String asset) async {
     flutterMidi.unmute(); // Optionally Unmute
-    ByteData _byte = await rootBundle.load(asset);
-    flutterMidi.prepare(sf2: _byte, name: path.replaceAll('assets/', ''));
+    ByteData byte = await rootBundle.load(asset);
+    flutterMidi.prepare(sf2: byte, name: path.replaceAll('assets/', ''));
   }
 
   Future<void> _makeCall(String num) async {
@@ -97,16 +97,16 @@ class _MyHomePageState extends State<MyHomePage> {
             },
             items: [
               DropdownMenuItem(
-                child: Text('piano'),
                 value: 'assets/Yamaha-Grand-Lite-SF-v1.1.sf2',
+                child: Text('piano'),
               ),
               DropdownMenuItem(
-                child: Text('guitar'),
                 value: 'assets/guitars.sf2',
+                child: Text('guitar'),
               ),
               DropdownMenuItem(
-                child: Text('flute'),
                 value: 'assets/Expressive Flute SSO-v1.2.sf2',
+                child: Text('flute'),
               ),
             ],
           ),
